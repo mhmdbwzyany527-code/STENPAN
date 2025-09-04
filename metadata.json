@@ -1,0 +1,7 @@
+{
+  "name": "STENPAN تم تصميمه من طرف شركة ARTEYA AI//V 1.8 النسخة الجديدة",
+  "description": "An AI chatbot application that resembles ChatGPT, supporting both English and Arabic languages. Users can engage in a conversation with the powerful STENPAN model.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
